@@ -1,0 +1,17 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+#messages {
+    border: 1px solid #ccc;
+    height: 250px;
+    overflow-y: auto;
+    margin: 10px;
+    padding: 10px;
+}
+
+#users {
+    margin: 10px;
+    font-weight: bold;
+}
